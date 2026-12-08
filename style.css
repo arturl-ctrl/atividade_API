@@ -1,0 +1,117 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+  background: black;
+  font-family: Georgia, "Times New Roman", serif;
+  color: black;
+}
+
+.cartao {
+  width: 100%;
+  max-width: 420px;
+  background: #9a9a9a;
+  border: 4px solid red;
+  border-radius: 14px;
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 1.6rem;
+}
+
+.busca { text-align: left; }
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid black;
+  border-radius: 6px;
+  background: #fff;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid rgb(146, 29, 29);
+  outline-offset: 2px;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  border: 2px solid black;
+  border-radius: 6px;
+  box-shadow: #0a0b11;
+}
+
+.btn-buscar { background: #95f7e2; color: #048d18fa; transition: transform 0.2s ease; }
+.btn-limpar { background: #fb9a9a; color: #b3261e; transition: transform 0.2s ease; }
+
+.btn-buscar:hover{
+  transform: scale(1.1);
+  box-shadow: #0a0b11;
+}
+
+.btn-limpar:hover{
+  transform: scale(1.1);
+}
+
+button:hover { filter: brightness(0.95); }
+
+#mensagem {
+  min-height: 1.4em;
+  margin: 16px 0 8px;
+  font-size: 0.95rem;
+}
+
+#mensagem.erro { color: #b3261e; }
+
+.moldura {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #e8ebf7;
+  border: 3px solid #0a0b11;
+  border-radius: 10px;
+  overflow: hidden;
+  color: #5b6593;
+}
+
+.moldura img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.nome-encontrado {
+  margin: 12px 0 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buscar Personagens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cartao">
+    <h1>Personagens Disney⬇️</h1>
+
+    <div class="busca">
+      <label for="nome">Nome do personagem:</label>
+      <input type="text" id="nome" placeholder="Ex: Mickey Mouse" autocomplete="off">
+      <div class="botoes">
+        <button id="btnBuscar" class="btn-buscar">Buscar</button>
+        <button id="btnLimpar" class="btn-limpar">Limpar</button>
+      </div>
+    </div>
+
+    <p id="mensagem" role="status"></p>
+
+    <div class="moldura" id="moldura">
+      <img id="imagem" alt="" hidden>
+      <span id="vazio">A imagem aparece aqui...</span>
+    </div>
+    <p id="nomeEncontrado" class="nome-encontrado"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
